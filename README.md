@@ -1,0 +1,2 @@
+# Hospital-management-
+A Hospital Management System developed using HTML, CSS, and JavaScript that enables efficient management of patient records, appointment scheduling, and basic healthcare operations with a user-friendly interface.
